@@ -87,10 +87,6 @@ This is a UI-complete product build: every screen and flow works with local data
 |---|---|---|---|
 | ![Home](assets/home.png) | ![Promo](assets/promo.png) | ![Drinks](assets/drinks.png) | ![Menu](assets/menu.png) |
 
-| Payment | | | |
-|---|---|---|---|
-| ![Payment](assets/payment.png) | | | |
-
 ## 🔒 About the source code
 
 The source code is kept in a **private repository** to protect the work. This page documents the architecture, structure, and decisions behind it. I am happy to grant temporary read access for evaluation, or walk through the code live in an interview.
